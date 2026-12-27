@@ -1,0 +1,19 @@
+{
+    "name": "Tu Cine Latino",
+    "plugin": "plugin.video.tucinelatino",
+    "priority": 100,
+    "is_resolvable": "true",
+    "make_playlist": "true",
+    "search_movie": [
+        "plugin://plugin.video.tucinelatino/?action=search&query={title}",
+        {
+            "title": "(?i){title}"
+        }
+    ],
+    "search_episode": [
+        "plugin://plugin.video.tucinelatino/?action=search&query={showname}",
+        {
+            "title": "(?i){showname}"
+        }
+    ]
+}
