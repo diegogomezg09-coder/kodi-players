@@ -7,11 +7,17 @@
     "search_movie": [
         "plugin://plugin.video.tucinelatino/?action=search&query={title}",
         {
+            "keyboard": "{title}"
+        },
+        {
             "title": "(?i){title}"
         }
     ],
     "search_episode": [
         "plugin://plugin.video.tucinelatino/?action=search&query={showname}",
+        {
+            "keyboard": "{showname}"
+        },
         {
             "title": "(?i){showname}"
         }
