@@ -1,0 +1,9 @@
+{
+    "name": "Elementum",
+    "plugin": "plugin.video.elementum",
+    "priority": 200,
+    "is_resolvable": "false",
+    "make_playlist": "false",
+    "play_movie": "plugin://plugin.video.elementum/movie/{tmdb}/play",
+    "play_episode": "plugin://plugin.video.elementum/show/{tmdb}/season/{season}/episode/{episode}/play"
+}
